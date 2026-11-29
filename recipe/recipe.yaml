@@ -11,8 +11,6 @@ package:
 source:
   url: https://pypi.org/packages/source/l/langgraph-api/langgraph_api-${{ version }}.tar.gz
   sha256: 582f08835f449d80d14acc0d2fd2de2396392d24d92376852c264e56af6f450b
-  patches:
-    - patches/0001-strip-windows-incompatible-deps.patch
 
 build:
   number: 0
